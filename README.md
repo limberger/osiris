@@ -1,6 +1,11 @@
 # OSIRIS
 
-Este repositório reúne os quatro componentes principais do ecossistema OSIRIS:
+Este repositório funciona como um repositório “guia” do projeto OSIRIS. A ideia é manter a organização recomendada:
+
+- um repositório principal para documentação e visão geral
+- quatro repositórios separados para cada componente do sistema
+
+Os repositórios de implementação são:
 
 - [osiris_back](osiris_back) — camada de backend do projeto
 - [osiris_front](osiris_front) — camada de frontend/interface
